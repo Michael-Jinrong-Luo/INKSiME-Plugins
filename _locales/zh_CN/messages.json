@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "INKSiME · 此刻",
+    "description": "扩展名称"
+  },
+  "appDesc": {
+    "message": "把网页上选中的文字送进 INKSiME：立马写笔记、加入到待办、引用到此刻。",
+    "description": "扩展说明"
+  }
+}

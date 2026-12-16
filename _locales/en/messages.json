@@ -1,0 +1,10 @@
+{
+  "appName": {
+    "message": "INKSiME · One Moment",
+    "description": "Extension name"
+  },
+  "appDesc": {
+    "message": "Send selected text from any web page into INKSiME: quick note, add to tasks, or cite to One Moment.",
+    "description": "Extension description"
+  }
+}
