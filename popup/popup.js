@@ -134,6 +134,13 @@ function render() {
     </div>
 
     <div class="hint"><span>${esc(t(lang, 'popup.hint.use'))}</span></div>
+    <nav class="links" aria-label="${esc(t(lang, 'popup.links.label'))}">
+      <a href="https://inksime.jr-l.com/" target="_blank" rel="noopener noreferrer">${esc(t(lang, 'popup.links.website'))} <span>↗</span></a>
+      <a href="https://github.com/Michael-Jinrong-Luo/INKSiME-Plugins" target="_blank" rel="noopener noreferrer">${esc(t(lang, 'popup.links.plugins'))} <span>↗</span></a>
+      <a href="https://github.com/Michael-Jinrong-Luo/INKSiME" target="_blank" rel="noopener noreferrer">${esc(t(lang, 'popup.links.source'))} <span>↗</span></a>
+      <a href="https://github.com/Michael-Jinrong-Luo" target="_blank" rel="noopener noreferrer">${esc(t(lang, 'popup.links.author'))} <span>↗</span></a>
+      <a href="https://jr-l.com" target="_blank" rel="noopener noreferrer">${esc(t(lang, 'popup.links.personal'))} <span>↗</span></a>
+    </nav>
     <div class="foot"><span>${esc(t(lang, 'popup.footer', { v: state.version || '' }))}</span><span>CHROME / EDGE</span></div>
   `;
   bind();

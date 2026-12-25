@@ -126,3 +126,9 @@ button { font: inherit; color: inherit; cursor: pointer; }
   border-radius: 2px; background: var(--paper-2); font-family: var(--mono); font-size: 8.5px; color: var(--ink-2);
 }
 .foot { display: flex; justify-content: space-between; align-items: center; padding-top: 2px; font-family: var(--mono); font-size: 8px; letter-spacing: .06em; color: var(--ink-4); }
+
+/* ---------- project links ---------- */
+.links { display: flex; flex-wrap: wrap; gap: 6px 12px; padding-top: 1px; font-family: var(--mono); font-size: 8.5px; line-height: 1.5; letter-spacing: .015em; }
+.links a { color: var(--ink-2); text-decoration: none; border-bottom: 1px solid var(--line); padding-bottom: 1px; transition: color .14s, border-color .14s; }
+.links a:hover { color: var(--accent); border-color: var(--accent); }
+.links a span { color: var(--ink-3); }
