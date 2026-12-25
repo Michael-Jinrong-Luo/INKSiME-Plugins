@@ -61,6 +61,10 @@ The UI follows your browser language (Chinese → 中文, everything else → En
 
 The interaction is tiny: **read → select → right-click → keep**.
 
+[![Hand-drawn right-click field guide: a page of The Commonplace with a passage selected, the Chrome context menu with INKSiME highlighted, its submenu of Quick note, Add to tasks and Cite to One Moment, and three paper cards showing where each lands.](docs/assets/right-click-guide-en.webp)](docs/assets/right-click-guide-en.webp)
+
+<p align="center"><sub><strong>The right-click field guide.</strong> A hand-drawn walkthrough — not a screenshot. Select a line, right-click, choose <strong>INKSiME</strong>, and see where the passage lands.</sub></p>
+
 [![The Cite to One Moment confirmation card, rendered from the extension's own UI over a sample reading page.](docs/assets/screenshot-cite-dialog.webp)](docs/assets/screenshot-cite-dialog.webp)
 
 <p align="center"><sub><strong>Cite to One Moment.</strong> The real confirmation card from <code>content/page-ui.js</code>, shown over a sample reading page. The source link is ticked by default and can be removed before the passage is sent.</sub></p>
@@ -162,7 +166,7 @@ INSiME Plugins/
     popup.html / popup.css / popup.js
   icons/                     16 / 32 / 48 / 128 px icons
   _locales/                  manifest name and description (en, zh_CN)
-  docs/assets/               README posters and interface captures
+  docs/assets/               README posters, hand-drawn guides, interface captures and social preview
 ```
 
 The extension is a separate project from the `inksime/` web app. The web side adds one bridge module, `inksime/assets/js/ext.js`, which accepts extension commands and broadcasts One Moment changes; the extension never needs to be bundled into the site.
@@ -289,6 +293,10 @@ Development validation covers **42 page-side bridge tests** and **52 Edge real-l
 
 动作很简单：**阅读 → 选中 → 右键 → 留下**。
 
+[![手绘右键使用指南：一篇 The Commonplace 的文章中选中一段话，Chrome 右键菜单高亮 INKSiME，并展开「立马写笔记 / 加入到待办 / 引用到此刻」三个去处及对应的落点卡片。](docs/assets/right-click-guide-zh.webp)](docs/assets/right-click-guide-zh.webp)
+
+<p align="center"><sub><strong>右键手绘导览。</strong> 不是干巴巴的截图：选中一行 → 右键 → 点 <strong>INKSiME</strong> → 选一个落脚处。网页、菜单、光标、箭头与落点卡片均以纸墨手绘风重画，延续产品原本的设计语言。</sub></p>
+
 [![「引用到此刻」确认卡：扩展自己的 UI 渲染在一张示例阅读页面上。](docs/assets/screenshot-cite-dialog.webp)](docs/assets/screenshot-cite-dialog.webp)
 
 <p align="center"><sub><strong>引用到此刻。</strong> 这张确认卡由 <code>content/page-ui.js</code> 的真实界面渲染在示例阅读页上。来源网址默认勾选，可以在放入「此刻」前取消。</sub></p>
@@ -390,7 +398,7 @@ INSiME Plugins/
     popup.html / popup.css / popup.js
   icons/                     16 / 32 / 48 / 128 图标
   _locales/                  manifest 名称与说明（en、zh_CN）
-  docs/assets/               README 海报与界面截图
+  docs/assets/               README 海报、手绘导览、界面截图与 Social preview 海报
 ```
 
 扩展与 `inksime/` 网页程序是两个独立项目。网页端只多了一个桥接模块 `inksime/assets/js/ext.js`，负责接收扩展命令并广播「此刻」变化；扩展无需打进网站。
