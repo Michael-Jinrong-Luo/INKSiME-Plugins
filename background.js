@@ -141,7 +141,7 @@ async function findInksime() {
   try { tabs = await chrome.tabs.query({}); } catch { return null; }
   const cands = tabs.filter((tab) => tab.id && tab.url && /^(https?|file):/i.test(tab.url));
   if (!cands.length) return null;
-  // 已知域名（inksime.jr-l.com / inksime.zone.id / inksime.cc.cd / 本机）优先，
+  // 已知域名（唯一生产域名 inksime.jr-l.com / 本机）优先，
   // 但最终以「这个页面的 ext.js 回了 ping」为准，不按域名拒绝其他自部署地址。
   const named = cands.filter((tab) => looksLikeInksime(tab.url, tab.title || ''));
   const others = cands.filter((tab) => !named.includes(tab));

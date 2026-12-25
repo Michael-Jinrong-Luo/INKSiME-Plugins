@@ -4,6 +4,7 @@
   "short_name": "INKSiME",
   "version": "1.0.0",
   "description": "__MSG_appDesc__",
+  "homepage_url": "https://inksime.jr-l.com/",
   "default_locale": "zh_CN",
   "icons": {
     "16": "icons/icon16.png",
