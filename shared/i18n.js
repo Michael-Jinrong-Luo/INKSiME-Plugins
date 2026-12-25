@@ -61,6 +61,12 @@ const DICT = {
     'popup.lang.en': 'English',
     'popup.footer': 'v{v} · 只在本机通信，不联网',
     'popup.retry': '重新检测',
+    'popup.links.label': '相关链接',
+    'popup.links.website': 'INKSiME 官网',
+    'popup.links.plugins': 'GitHub · 扩展源码',
+    'popup.links.source': 'GitHub · INKSiME 源码',
+    'popup.links.author': 'GitHub · 作者',
+    'popup.links.personal': 'jr-l.com',
 
     /* 所有网页上的圆形「此刻」浮窗（和 INKSiME 里同款） */
     'mirror.label': '此刻',
@@ -134,6 +140,12 @@ const DICT = {
     'popup.lang.en': 'English',
     'popup.footer': 'v{v} · local only, no network',
     'popup.retry': 'Check again',
+    'popup.links.label': 'Links',
+    'popup.links.website': 'INKSiME website',
+    'popup.links.plugins': 'GitHub · extension',
+    'popup.links.source': 'GitHub · INKSiME',
+    'popup.links.author': 'GitHub · author',
+    'popup.links.personal': 'jr-l.com',
 
     /* circular One Moment FAB mirrored on every web page (same look as in INKSiME) */
     'mirror.label': 'One Moment',
